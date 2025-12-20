@@ -14,42 +14,17 @@ Passionate software developer currently focusing on AI/ML Mathematics, Algorithm
 
 ## Technical Skills
 
-**Languages:**
-- C++
-- Java
-- JavaScript
-- Python
-- HTML/CSS
-- Bash
+**Languages:** C++ • Java • JavaScript • Python • HTML/CSS • Bash
 
-**Frontend Development:**
-- React.js
-- Next.js
-- Redux
-- Tailwind CSS
-- Bootstrap
+**Frontend Development:** React.js • Next.js • Redux • Tailwind CSS • Bootstrap
 
-**Backend Development:**
-- Node.js
-- Express.js
-- MongoDB
-- MySQL
-- PostgreSQL
-- Firebase
+**Backend Development:** Node.js • Express.js • MongoDB • MySQL • PostgreSQL • Firebase
 
-**Mobile Development:**
-- Android
-- React Native
+**Mobile Development:** Android • React Native
 
-**Cloud & DevOps:**
-- AWS
-- Docker
-- Git
+**Cloud & DevOps:** AWS • Docker • Git
 
-**Tools & Design:**
-- Figma
-- Postman
-- Linux
+**Tools & Design:** Figma • Postman • Linux
 
 ## Current Focus
 
