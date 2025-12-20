@@ -31,7 +31,7 @@ Passionate software developer currently focusing on AI/ML Mathematics, Algorithm
 - AI/ML Mathematics and Algorithms
 - Building scalable web applications
 - Caching and Rate limiting
-- 
+
 
 ---
 
