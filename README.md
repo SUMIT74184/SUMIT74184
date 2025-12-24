@@ -18,7 +18,7 @@ Passionate software developer currently focusing on AI/ML Mathematics, Algorithm
 
 **Frontend Development:** React.js • Next.js • Redux • Tailwind CSS • Bootstrap
 
-**Backend Development:** Node.js • Express.js • MongoDB • MySQL • PostgreSQL • Firebase • Kafka • Redis
+**Backend Development:** Node.js • Express.js • MongoDb • Springboot • MySQL • PostgreSQL • Firebase • Kafka • Redis
 
 **Mobile Development:** Android • React Native
 
