@@ -12,26 +12,48 @@ Passionate software developer currently focusing on AI/ML Mathematics, Algorithm
 - **LinkedIn:** [linkedin.com/in/sumit-rai-learner](https://www.linkedin.com/in/sumit-rai-learner/)
 - **LeetCode:** [leetcode.com/u/__sumit](https://leetcode.com/u/__sumit/)
 
-## Technical Skills
+## 🛠 Technical Skills
 
-**Languages:** • Java • JavaScript • Python • HTML/CSS • Bash • C++
+### **Languages**
+Java • JavaScript (ES6+) • Python • C++ • HTML5/CSS3 • Bash  
 
-**Frontend Development:** React.js • Next.js • Redux • Tailwind CSS • Bootstrap
+---
 
-**Backend Development:** Node.js • Express.js • MongoDb • Springboot • MySQL • PostgreSQL • Firebase • Kafka • Redis
+### **Backend & Microservices**
+- **Frameworks:** Spring Boot • Node.js • Express.js  
+- **Architecture:** Microservices • Multi-tenancy • System Design • RESTful APIs  
+- **Messaging & Streams:** Apache Kafka • Redis (Pub/Sub & Caching)  
+- **Security:** JWT • OAuth2 • Rate Limiting (Fixed / Sliding Window)  
 
-**Mobile Development:** Android • React Native
+---
 
-**Cloud & DevOps:** AWS • Docker • Git • Kubernetes 
+### **Database & Storage**
+- **Relational:** PostgreSQL • MySQL  
+- **NoSQL:** MongoDB • Firebase  
+- **Caching:** Redis (Strategic Layering • Session Management)  
 
-**Tools & Design:** Figma • Postman • Linux
+---
 
-## Current Focus
+### **Frontend & Mobile**
+- **Web:** React.js • Next.js • Redux Toolkit • Tailwind CSS • Bootstrap  
+- **Mobile:** Android Development • React Native  
 
-- AI/ML Mathematics and Algorithms
-- Building scalable web applications
-- Caching and Rate limiting
+---
 
+### **AI/ML & MLOps**
+- **Core:** Mathematics for ML • NumPy • Pandas • Scikit-learn  
+- **Generative AI:** LLM Integration • Prompt Engineering • AI Workflows  
+- **Automation:** MLOps Basics • Data Pipeline Design  
+
+---
+
+### **Cloud & DevOps**
+AWS (EC2 • S3) • Docker • Kubernetes • Git • GitHub Actions • Linux (Ubuntu/Debian)  
+
+---
+
+### **Tools & Design**
+Postman • Figma • Swagger/OpenAPI • Shell Scripting  
 
 ---
 
