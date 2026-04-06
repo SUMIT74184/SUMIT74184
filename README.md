@@ -12,7 +12,7 @@ Passionate software developer currently focusing on AI/ML Mathematics, Algorithm
 - **LinkedIn:** [linkedin.com/in/sumit-rai-learner](https://www.linkedin.com/in/sumit-rai-learner/)
 - **LeetCode:** [leetcode.com/u/__sumit](https://leetcode.com/u/__sumit/)
 
-## 🛠 Technical Skills
+## -> Technical Skills
 
 ### **Languages**
 Java • JavaScript (ES6+) • Python • C++ • HTML5/CSS3 • Bash  
